@@ -1,0 +1,14 @@
+{
+  "name": "review-by-exception",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Review the checks instead of the code (arXiv:2612.01434).",
+  "plugins": [
+    {
+      "name": "review-by-exception",
+      "source": "./",
+      "description": "Human review only for changes to checks, specs and unauthorized classes."
+    }
+  ]
+}

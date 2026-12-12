@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "review-by-exception"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/review-by-exception"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Software Engineering After Human Comprehension? Review the Checks Instead of Code"
+  authors:
+    - family-names: Treude
+      given-names: Christoph
+  journal: "arXiv preprint arXiv:2612.01434"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.01434"

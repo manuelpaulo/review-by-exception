@@ -1,0 +1,21 @@
+{
+  "name": "review-by-exception",
+  "version": "0.1.0",
+  "description": "Review the checks instead of the code. Classifies a diff into changes to verification (tests, CI, lint, hooks), specifications, authorized code and the rest, so humans review only the exceptions; a hook makes the agent ask before editing a check. Implements review by exception (arXiv:2612.01434).",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/review-by-exception",
+  "repository": "https://github.com/manuelpaulo/review-by-exception",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "code-review",
+    "testing",
+    "ci",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
