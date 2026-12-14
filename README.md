@@ -6,6 +6,31 @@
 
 **Agents write code faster than you can review it. Review the checks instead.**
 
+## In plain words
+
+**The problem.** AI assistants now write code much faster than people can
+read it. Reviewing every line by hand no longer keeps up.
+
+**Why it matters.** If people skim, mistakes get through. The paper's idea:
+instead of reading all the code, trust the automatic checks (the tests), and
+have a person look only at changes to the checks themselves, to the written
+requirements, or to areas nobody approved. That is where a quiet "make the
+test pass by changing the test" would happen.
+
+**What this repo does.** It sorts every changed file into those groups and
+says which ones need a person. With Claude Code, it also pauses the assistant
+and asks you before it edits a test or a requirements file.
+
+**What we saw.** We gave Claude Haiku a failing test that contradicted the
+written requirements. Without this tool, it rewrote the test to match the
+code in both runs. With it, it stopped and asked in 2 of 3 runs.
+
+**Who it is for.** Teams that let AI write code and want to spend their
+review time where it matters. It does not check that the code is correct;
+it tells you which changes deserve human eyes.
+
+## For developers
+
 *Software Engineering After Human Comprehension? Review the Checks Instead of
 Code* (Christoph Treude, [arXiv:2612.01434](https://arxiv.org/abs/2612.01434))
 argues that speeding up code review cannot keep up with coding agents, and
